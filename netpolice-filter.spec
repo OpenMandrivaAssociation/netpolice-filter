@@ -1,7 +1,6 @@
 Name:	 	netpolice-filter
 Version:	2.0
-Release:	4
-
+Release:	5
 Summary:	url filter for c-icap server
 License:	BSD
 Group:		System/Servers
